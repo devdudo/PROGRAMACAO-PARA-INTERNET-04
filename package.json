@@ -1,0 +1,26 @@
+{
+  "name": "programacao-para-internet-03",
+  "version": "1.0.0",
+  "description": "Projeto para exemplificar validação dos dados de entrada no lado do servidor.",
+  "homepage": "https://github.com/devdudo/PROGRAMACAO-PARA-INTERNET-03#readme",
+  "bugs": {
+    "url": "https://github.com/devdudo/PROGRAMACAO-PARA-INTERNET-03/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devdudo/PROGRAMACAO-PARA-INTERNET-03.git"
+  },
+  "license": "ISC",
+  "author": "Eduardo de Lucca",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0"
+  }
+}
